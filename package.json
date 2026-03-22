@@ -1,7 +1,7 @@
 {
   "name": "codex-sub2api-debug",
   "version": "1.0.0",
-  "description": "Local CLI for scanning and cleaning exhausted Sub2API accounts",
+  "description": "CLI and local GUI for scanning and safely cleaning exhausted Sub2API OpenAI OAuth accounts",
   "main": "index.js",
   "scripts": {
     "gui": "node gui-server.js",
@@ -9,8 +9,26 @@
     "delete": "node index.js delete",
     "test": "node --test"
   },
-  "keywords": [],
-  "author": "",
+  "keywords": [
+    "sub2api",
+    "cli",
+    "gui",
+    "nodejs",
+    "openai",
+    "account-cleaner"
+  ],
+  "author": "nick20100930-pixel",
   "license": "ISC",
-  "type": "commonjs"
+  "type": "commonjs",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/nick20100930-pixel/codex-sub2api-debug.git"
+  },
+  "bugs": {
+    "url": "https://github.com/nick20100930-pixel/codex-sub2api-debug/issues"
+  },
+  "homepage": "https://github.com/nick20100930-pixel/codex-sub2api-debug#readme",
+  "engines": {
+    "node": ">=20"
+  }
 }

@@ -1,8 +1,19 @@
-# sub2api account cleanup CLI
+# Sub2API Account Cleaner
 
-Local CLI for scanning and deleting exhausted `sub2api` account records from your own deployed instance.
+[![CI](https://github.com/nick20100930-pixel/codex-sub2api-debug/actions/workflows/ci.yml/badge.svg)](https://github.com/nick20100930-pixel/codex-sub2api-debug/actions/workflows/ci.yml)
+[![License: ISC](https://img.shields.io/badge/license-ISC-0f766e.svg)](./LICENSE)
+
+Local CLI + GUI for scanning and safely deleting exhausted `sub2api` account records from your own deployed instance.
 
 It does not touch your server, domain, or IDC panel. It only operates on `sub2api` admin account records through the REST API.
+
+## Highlights
+
+- Scans `openai/oauth` accounts whose 7-day Codex window is fully exhausted
+- Revalidates each candidate immediately before deletion
+- Writes sanitized backups outside the repo by default
+- Ships with both a terminal CLI and a local browser GUI
+- Includes automated tests and GitHub Actions CI
 
 ## What it does
 
@@ -13,7 +24,14 @@ It does not touch your server, domain, or IDC panel. It only operates on `sub2ap
   - `type === "oauth"`
   - `codex_7d_used_percent >= 100`
   - the 7-day reset time is still in the future
-- In delete mode, writes a JSON backup first, then deletes candidates one by one with `DELETE /api/v1/admin/accounts/:id`
+- Requires a fresh usage snapshot before a record can qualify for deletion
+- In delete mode, writes a sanitized JSON backup first, then re-fetches and re-checks each candidate before issuing `DELETE /api/v1/admin/accounts/:id`
+
+## Requirements
+
+- Node.js 20+
+- A `sub2api` admin account
+- Network access to your deployed `sub2api` instance
 
 ## Environment variables
 
@@ -31,24 +49,19 @@ Optional flags:
 - `--base-url https://example.com`
 - `--email admin@example.com`
 
+## Quick start
+
+```bash
+npm install
+npm run scan -- --json
+```
+
 ## Commands
 
 Preview only:
 
 ```bash
 npm run scan
-```
-
-Start the local GUI:
-
-```bash
-npm run gui
-```
-
-Then open:
-
-```bash
-http://127.0.0.1:43123
 ```
 
 Machine-readable preview:
@@ -69,6 +82,22 @@ Delete with JSON output:
 npm run delete -- --confirm --json
 ```
 
+## GUI
+
+Start the local GUI:
+
+```bash
+npm run gui
+```
+
+Then open:
+
+```bash
+http://127.0.0.1:43123
+```
+
+The GUI talks only to the local helper server, which then proxies requests to your configured `sub2api` instance.
+
 ## Backups
 
 - Delete mode creates a sanitized backup before deleting anything.
@@ -82,3 +111,11 @@ npm run delete -- --confirm --json
 - `npm run delete` without `--confirm` is rejected.
 - Delete mode re-fetches each candidate before deleting it; if it no longer qualifies, it is reported as `skipped`.
 - The backup is intentionally sanitized and does not include raw credentials or tokens.
+
+## Development
+
+Run the test suite:
+
+```bash
+npm test
+```
