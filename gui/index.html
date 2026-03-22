@@ -1,0 +1,139 @@
+<!doctype html>
+<html lang="zh-CN">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Sub2API 清理台</title>
+    <link rel="stylesheet" href="/styles.css" />
+  </head>
+  <body>
+    <div class="backdrop"></div>
+    <main class="shell">
+      <section class="hero panel">
+        <div>
+          <p class="eyebrow">Local Control Surface</p>
+          <h1>Sub2API 清理台</h1>
+          <p class="lede">
+            本地登录你的 <code>sub2api</code> 后台，扫描 7 天窗口已耗尽的
+            <code>openai/oauth</code> 账号，并在删除前自动做 JSON 备份。
+          </p>
+        </div>
+        <div class="hero-metrics">
+          <article class="metric-card">
+            <span class="metric-label">Scanned</span>
+            <strong id="metric-total">-</strong>
+          </article>
+          <article class="metric-card danger">
+            <span class="metric-label">Candidates</span>
+            <strong id="metric-candidates">-</strong>
+          </article>
+          <article class="metric-card success">
+            <span class="metric-label">Deleted</span>
+            <strong id="metric-deleted">-</strong>
+          </article>
+        </div>
+      </section>
+
+      <section class="grid">
+        <form id="config-form" class="panel control-panel">
+          <div class="panel-head">
+            <div>
+              <p class="eyebrow">Connection</p>
+              <h2>实例配置</h2>
+            </div>
+            <span id="status-pill" class="status-pill idle">Idle</span>
+          </div>
+
+          <label>
+            <span>Sub2API 地址</span>
+            <input id="baseUrl" name="baseUrl" type="url" placeholder="https://example-sub2api.com" required />
+          </label>
+
+          <label>
+            <span>管理员邮箱</span>
+            <input id="email" name="email" type="email" placeholder="admin@example.com" required />
+          </label>
+
+          <label>
+            <span>密码</span>
+            <input id="password" name="password" type="password" placeholder="仅保存在当前页内存" required />
+          </label>
+
+          <label>
+            <span>分页大小</span>
+            <input id="pageSize" name="pageSize" type="number" min="1" step="1" value="100" />
+          </label>
+
+          <div class="confirm-wrap">
+            <input id="confirm-delete" name="confirmDelete" type="checkbox" />
+            <label for="confirm-delete">我确认删除的是 `sub2api` 账号记录，不是服务器或域名</label>
+          </div>
+
+          <div class="action-row">
+            <button id="scan-button" type="button" class="button secondary">扫描候选</button>
+            <button id="delete-button" type="button" class="button danger">备份并删除</button>
+          </div>
+
+          <p class="hint">
+            删除操作默认会把脱敏备份写到 <code>~/.sub2api-cleaner/backups</code>，也可以在 CLI 里用 <code>--backup-dir</code> 覆盖。
+          </p>
+        </form>
+
+        <section class="panel output-panel">
+          <div class="panel-head">
+            <div>
+              <p class="eyebrow">Run Output</p>
+              <h2>执行结果</h2>
+            </div>
+            <button id="copy-json" class="ghost-button" type="button">复制 JSON</button>
+          </div>
+
+          <div class="summary-grid">
+            <article class="summary-card">
+              <span>Last Mode</span>
+              <strong id="summary-mode">-</strong>
+            </article>
+            <article class="summary-card">
+              <span>Scanned At</span>
+              <strong id="summary-time">-</strong>
+            </article>
+            <article class="summary-card">
+              <span>Backup</span>
+              <strong id="summary-backup">-</strong>
+            </article>
+          </div>
+
+          <div id="message-box" class="message-box muted">先填配置，再点“扫描候选”。</div>
+
+          <div class="table-wrap">
+            <table>
+              <thead>
+                <tr>
+                  <th>ID</th>
+                  <th>Name</th>
+                  <th>Status</th>
+                  <th>Sched</th>
+                  <th>7d%</th>
+                  <th>7d Reset At</th>
+                  <th>Result</th>
+                </tr>
+              </thead>
+              <tbody id="results-body">
+                <tr class="empty-row">
+                  <td colspan="7">暂无结果</td>
+                </tr>
+              </tbody>
+            </table>
+          </div>
+
+          <details class="json-panel">
+            <summary>原始 JSON</summary>
+            <pre id="raw-json">{}</pre>
+          </details>
+        </section>
+      </section>
+    </main>
+
+    <script src="/app.js"></script>
+  </body>
+  </html>

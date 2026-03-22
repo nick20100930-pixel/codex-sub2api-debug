@@ -1,0 +1,16 @@
+{
+  "name": "codex-sub2api-debug",
+  "version": "1.0.0",
+  "description": "Local CLI for scanning and cleaning exhausted Sub2API accounts",
+  "main": "index.js",
+  "scripts": {
+    "gui": "node gui-server.js",
+    "scan": "node index.js scan",
+    "delete": "node index.js delete",
+    "test": "node --test"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "type": "commonjs"
+}
