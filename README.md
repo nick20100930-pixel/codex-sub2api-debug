@@ -7,6 +7,14 @@ Local CLI + GUI for scanning and safely deleting exhausted `sub2api` account rec
 
 It does not touch your server, domain, or IDC panel. It only operates on `sub2api` admin account records through the REST API.
 
+## GUI preview
+
+![GUI overview](./assets/gui-overview.svg)
+
+![GUI scan results](./assets/gui-scan-results.svg)
+
+![GUI delete safety flow](./assets/gui-delete-safety.svg)
+
 ## Highlights
 
 - Scans `openai/oauth` accounts whose 7-day Codex window is fully exhausted

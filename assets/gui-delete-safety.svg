@@ -1,0 +1,70 @@
+<svg width="1440" height="900" viewBox="0 0 1440 900" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <linearGradient id="bg3" x1="0" y1="0" x2="1440" y2="900" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#F6F0E4"/>
+      <stop offset="1" stop-color="#EBE1CF"/>
+    </linearGradient>
+    <filter id="shadow3" x="0" y="0" width="1440" height="900" filterUnits="userSpaceOnUse" color-interpolation-filters="sRGB">
+      <feDropShadow dx="0" dy="18" stdDeviation="24" flood-color="#432D1C" flood-opacity="0.15"/>
+    </filter>
+  </defs>
+
+  <rect width="1440" height="900" fill="url(#bg3)"/>
+  <circle cx="180" cy="760" r="210" fill="#2F6F3E" fill-opacity="0.08"/>
+  <circle cx="1260" cy="138" r="200" fill="#A13D2D" fill-opacity="0.08"/>
+
+  <text x="96" y="120" fill="#A13D2D" font-size="16" font-family="Avenir Next, Segoe UI, sans-serif" letter-spacing="3">DELETE SAFETY</text>
+  <text x="96" y="176" fill="#241B14" font-size="56" font-family="Georgia, Times New Roman, serif" font-weight="700">Backup first, re-check before delete</text>
+  <text x="96" y="220" fill="#6B5B4D" font-size="22" font-family="Avenir Next, Segoe UI, sans-serif">The delete path is designed to leave an audit trail and avoid removing accounts that no longer qualify.</text>
+
+  <g filter="url(#shadow3)">
+    <rect x="88" y="274" width="1264" height="542" rx="34" fill="#FFFDF8" fill-opacity="0.92" stroke="#8A6A4F" stroke-opacity="0.14"/>
+  </g>
+
+  <rect x="126" y="316" width="364" height="456" rx="28" fill="#FFF9EF" stroke="#8A6A4F" stroke-opacity="0.14"/>
+  <text x="156" y="362" fill="#241B14" font-size="34" font-family="Georgia, Times New Roman, serif" font-weight="700">Safety sequence</text>
+
+  <rect x="156" y="404" width="304" height="86" rx="22" fill="#FFFDF8" stroke="#8A6A4F" stroke-opacity="0.14"/>
+  <text x="182" y="440" fill="#065F5B" font-size="16" font-family="Avenir Next, Segoe UI, sans-serif" font-weight="700">1. Write sanitized backup</text>
+  <text x="182" y="468" fill="#6B5B4D" font-size="16" font-family="Avenir Next, Segoe UI, sans-serif">Stored outside the repo in ~/.sub2api-cleaner/backups</text>
+
+  <rect x="156" y="512" width="304" height="86" rx="22" fill="#FFFDF8" stroke="#8A6A4F" stroke-opacity="0.14"/>
+  <text x="182" y="548" fill="#065F5B" font-size="16" font-family="Avenir Next, Segoe UI, sans-serif" font-weight="700">2. Re-fetch every candidate</text>
+  <text x="182" y="576" fill="#6B5B4D" font-size="16" font-family="Avenir Next, Segoe UI, sans-serif">Delete only if the account still qualifies right now</text>
+
+  <rect x="156" y="620" width="304" height="86" rx="22" fill="#FFFDF8" stroke="#8A6A4F" stroke-opacity="0.14"/>
+  <text x="182" y="656" fill="#065F5B" font-size="16" font-family="Avenir Next, Segoe UI, sans-serif" font-weight="700">3. Record skipped + failed</text>
+  <text x="182" y="684" fill="#6B5B4D" font-size="16" font-family="Avenir Next, Segoe UI, sans-serif">Timeouts, no-longer-eligible rows, and errors remain visible</text>
+
+  <rect x="530" y="316" width="782" height="170" rx="28" fill="#FFFDF8" stroke="#8A6A4F" stroke-opacity="0.14"/>
+  <text x="560" y="360" fill="#241B14" font-size="32" font-family="Georgia, Times New Roman, serif" font-weight="700">Delete summary</text>
+  <text x="560" y="396" fill="#6B5B4D" font-size="18" font-family="Avenir Next, Segoe UI, sans-serif">The GUI shows what happened after the run instead of only a pass/fail state.</text>
+
+  <rect x="560" y="426" width="198" height="40" rx="18" fill="#FBE6E2"/>
+  <text x="590" y="452" fill="#A13D2D" font-size="16" font-family="Avenir Next, Segoe UI, sans-serif" font-weight="700">backup written</text>
+  <text x="780" y="452" fill="#241B14" font-size="16" font-family="SFMono-Regular, Menlo, monospace">~/.sub2api-cleaner/backups/sub2api-accounts-...</text>
+
+  <rect x="530" y="514" width="248" height="252" rx="28" fill="#FFFDF8" stroke="#8A6A4F" stroke-opacity="0.14"/>
+  <rect x="796" y="514" width="248" height="252" rx="28" fill="#FFFDF8" stroke="#8A6A4F" stroke-opacity="0.14"/>
+  <rect x="1062" y="514" width="250" height="252" rx="28" fill="#FFFDF8" stroke="#8A6A4F" stroke-opacity="0.14"/>
+
+  <text x="560" y="554" fill="#6B5B4D" font-size="14" font-family="Avenir Next, Segoe UI, sans-serif" letter-spacing="1.5">DELETED</text>
+  <text x="826" y="554" fill="#6B5B4D" font-size="14" font-family="Avenir Next, Segoe UI, sans-serif" letter-spacing="1.5">FAILED</text>
+  <text x="1092" y="554" fill="#6B5B4D" font-size="14" font-family="Avenir Next, Segoe UI, sans-serif" letter-spacing="1.5">SKIPPED</text>
+
+  <text x="560" y="612" fill="#2F6F3E" font-size="46" font-family="Georgia, Times New Roman, serif" font-weight="700">2</text>
+  <text x="826" y="612" fill="#A13D2D" font-size="46" font-family="Georgia, Times New Roman, serif" font-weight="700">1</text>
+  <text x="1092" y="612" fill="#065F5B" font-size="46" font-family="Georgia, Times New Roman, serif" font-weight="700">1</text>
+
+  <text x="560" y="658" fill="#241B14" font-size="18" font-family="Avenir Next, Segoe UI, sans-serif">[1368] mosera3e63e9@yo.hush2u.com</text>
+  <text x="560" y="692" fill="#241B14" font-size="18" font-family="Avenir Next, Segoe UI, sans-serif">[1364] ammamaria3e63b0@g9.cloudvxz.com</text>
+
+  <text x="826" y="658" fill="#241B14" font-size="18" font-family="Avenir Next, Segoe UI, sans-serif">[1362] timeout after 30000ms</text>
+  <text x="826" y="692" fill="#6B5B4D" font-size="16" font-family="Avenir Next, Segoe UI, sans-serif">Batch continues with remaining rows.</text>
+
+  <text x="1092" y="658" fill="#241B14" font-size="18" font-family="Avenir Next, Segoe UI, sans-serif">[1376] no_longer_eligible</text>
+  <text x="1092" y="692" fill="#6B5B4D" font-size="16" font-family="Avenir Next, Segoe UI, sans-serif">Reset window changed after the scan.</text>
+
+  <rect x="530" y="792" width="782" height="12" rx="6" fill="#8A6A4F" fill-opacity="0.12"/>
+  <rect x="530" y="792" width="494" height="12" rx="6" fill="#0B7A75"/>
+</svg>

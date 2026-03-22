@@ -1,0 +1,107 @@
+<svg width="1440" height="900" viewBox="0 0 1440 900" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <linearGradient id="bg" x1="80" y1="40" x2="1320" y2="860" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#F4EFE4"/>
+      <stop offset="1" stop-color="#EFE6D5"/>
+    </linearGradient>
+    <linearGradient id="card" x1="0" y1="0" x2="1" y2="1">
+      <stop stop-color="#FFFDF8" stop-opacity="0.96"/>
+      <stop offset="1" stop-color="#FFF7EC" stop-opacity="0.9"/>
+    </linearGradient>
+    <filter id="shadow" x="0" y="0" width="1440" height="900" filterUnits="userSpaceOnUse" color-interpolation-filters="sRGB">
+      <feDropShadow dx="0" dy="24" stdDeviation="30" flood-color="#432D1C" flood-opacity="0.14"/>
+    </filter>
+  </defs>
+
+  <rect width="1440" height="900" fill="url(#bg)"/>
+  <circle cx="188" cy="122" r="220" fill="#0B7A75" fill-opacity="0.08"/>
+  <circle cx="1264" cy="772" r="236" fill="#A13D2D" fill-opacity="0.08"/>
+
+  <g filter="url(#shadow)">
+    <rect x="62" y="54" width="1316" height="792" rx="34" fill="#FFFCF6" fill-opacity="0.68" stroke="#8A6A4F" stroke-opacity="0.16"/>
+  </g>
+
+  <text x="98" y="112" fill="#065F5B" font-size="16" font-family="Avenir Next, Segoe UI, sans-serif" letter-spacing="3">LOCAL CONTROL SURFACE</text>
+  <text x="98" y="176" fill="#241B14" font-size="58" font-family="Georgia, Times New Roman, serif" font-weight="700">Sub2API Cleaner GUI</text>
+  <text x="98" y="220" fill="#6B5B4D" font-size="22" font-family="Avenir Next, Segoe UI, sans-serif">Scan exhausted OpenAI OAuth accounts, review candidates, and delete with backup-first safety.</text>
+
+  <rect x="928" y="108" width="128" height="108" rx="24" fill="url(#card)" stroke="#8A6A4F" stroke-opacity="0.14"/>
+  <rect x="1076" y="108" width="128" height="108" rx="24" fill="url(#card)" stroke="#8A6A4F" stroke-opacity="0.14"/>
+  <rect x="1224" y="108" width="128" height="108" rx="24" fill="url(#card)" stroke="#8A6A4F" stroke-opacity="0.14"/>
+  <text x="952" y="146" fill="#6B5B4D" font-size="14" font-family="Avenir Next, Segoe UI, sans-serif" letter-spacing="1.5">SCANNED</text>
+  <text x="1100" y="146" fill="#6B5B4D" font-size="14" font-family="Avenir Next, Segoe UI, sans-serif" letter-spacing="1.5">CANDIDATES</text>
+  <text x="1248" y="146" fill="#6B5B4D" font-size="14" font-family="Avenir Next, Segoe UI, sans-serif" letter-spacing="1.5">DELETED</text>
+  <text x="954" y="194" fill="#241B14" font-size="42" font-family="Georgia, Times New Roman, serif" font-weight="700">57</text>
+  <text x="1102" y="194" fill="#A13D2D" font-size="42" font-family="Georgia, Times New Roman, serif" font-weight="700">3</text>
+  <text x="1250" y="194" fill="#2F6F3E" font-size="42" font-family="Georgia, Times New Roman, serif" font-weight="700">2</text>
+
+  <rect x="98" y="278" width="404" height="506" rx="28" fill="url(#card)" stroke="#8A6A4F" stroke-opacity="0.14"/>
+  <text x="128" y="326" fill="#065F5B" font-size="14" font-family="Avenir Next, Segoe UI, sans-serif" letter-spacing="2">CONNECTION</text>
+  <text x="128" y="366" fill="#241B14" font-size="34" font-family="Georgia, Times New Roman, serif" font-weight="700">Instance Config</text>
+  <rect x="388" y="320" width="84" height="38" rx="19" fill="#D7F1EE"/>
+  <text x="409" y="345" fill="#065F5B" font-size="15" font-family="Avenir Next, Segoe UI, sans-serif" font-weight="600">IDLE</text>
+
+  <text x="128" y="418" fill="#6B5B4D" font-size="15" font-family="Avenir Next, Segoe UI, sans-serif">Sub2API URL</text>
+  <rect x="128" y="432" width="344" height="54" rx="18" fill="#FFFDF9" stroke="#8A6A4F" stroke-opacity="0.18"/>
+  <text x="148" y="466" fill="#241B14" font-size="18" font-family="SFMono-Regular, Menlo, monospace">https://example-sub2api.com</text>
+
+  <text x="128" y="522" fill="#6B5B4D" font-size="15" font-family="Avenir Next, Segoe UI, sans-serif">Admin Email</text>
+  <rect x="128" y="536" width="344" height="54" rx="18" fill="#FFFDF9" stroke="#8A6A4F" stroke-opacity="0.18"/>
+  <text x="148" y="570" fill="#241B14" font-size="18" font-family="SFMono-Regular, Menlo, monospace">admin@example.com</text>
+
+  <text x="128" y="626" fill="#6B5B4D" font-size="15" font-family="Avenir Next, Segoe UI, sans-serif">Password</text>
+  <rect x="128" y="640" width="344" height="54" rx="18" fill="#FFFDF9" stroke="#8A6A4F" stroke-opacity="0.18"/>
+  <text x="148" y="674" fill="#6B5B4D" font-size="18" font-family="SFMono-Regular, Menlo, monospace">••••••••••••••••</text>
+
+  <rect x="128" y="718" width="344" height="72" rx="22" fill="#FFF7EC" stroke="#8A6A4F" stroke-opacity="0.12"/>
+  <rect x="148" y="742" width="20" height="20" rx="6" fill="#0B7A75" fill-opacity="0.16" stroke="#0B7A75" stroke-opacity="0.5"/>
+  <path d="M154 752L159 757L166 748" stroke="#0B7A75" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/>
+  <text x="182" y="758" fill="#241B14" font-size="16" font-family="Avenir Next, Segoe UI, sans-serif">Delete only account records, never the server or domain.</text>
+
+  <rect x="128" y="806" width="166" height="54" rx="18" fill="#F5E7CC" stroke="#8A6A4F" stroke-opacity="0.18"/>
+  <rect x="306" y="806" width="166" height="54" rx="18" fill="#973526"/>
+  <text x="174" y="840" fill="#241B14" font-size="18" font-family="Avenir Next, Segoe UI, sans-serif" font-weight="600">Scan Candidates</text>
+  <text x="342" y="840" fill="#FFF9F5" font-size="18" font-family="Avenir Next, Segoe UI, sans-serif" font-weight="600">Backup + Delete</text>
+
+  <rect x="532" y="278" width="782" height="506" rx="28" fill="url(#card)" stroke="#8A6A4F" stroke-opacity="0.14"/>
+  <text x="562" y="326" fill="#065F5B" font-size="14" font-family="Avenir Next, Segoe UI, sans-serif" letter-spacing="2">RUN OUTPUT</text>
+  <text x="562" y="366" fill="#241B14" font-size="34" font-family="Georgia, Times New Roman, serif" font-weight="700">Review Results</text>
+
+  <rect x="1122" y="320" width="162" height="42" rx="16" fill="#FFFDF9" stroke="#8A6A4F" stroke-opacity="0.18"/>
+  <text x="1163" y="347" fill="#241B14" font-size="16" font-family="Avenir Next, Segoe UI, sans-serif" font-weight="600">Copy JSON</text>
+
+  <rect x="562" y="400" width="226" height="102" rx="22" fill="#FFFDF9" stroke="#8A6A4F" stroke-opacity="0.14"/>
+  <rect x="810" y="400" width="226" height="102" rx="22" fill="#FFFDF9" stroke="#8A6A4F" stroke-opacity="0.14"/>
+  <rect x="1058" y="400" width="226" height="102" rx="22" fill="#FFFDF9" stroke="#8A6A4F" stroke-opacity="0.14"/>
+  <text x="588" y="434" fill="#6B5B4D" font-size="14" font-family="Avenir Next, Segoe UI, sans-serif" letter-spacing="1.5">LAST MODE</text>
+  <text x="836" y="434" fill="#6B5B4D" font-size="14" font-family="Avenir Next, Segoe UI, sans-serif" letter-spacing="1.5">SCANNED AT</text>
+  <text x="1084" y="434" fill="#6B5B4D" font-size="14" font-family="Avenir Next, Segoe UI, sans-serif" letter-spacing="1.5">BACKUP</text>
+  <text x="588" y="478" fill="#241B14" font-size="32" font-family="Georgia, Times New Roman, serif" font-weight="700">scan</text>
+  <text x="836" y="478" fill="#241B14" font-size="20" font-family="Avenir Next, Segoe UI, sans-serif">2026-03-22 20:25</text>
+  <text x="1084" y="478" fill="#6B5B4D" font-size="18" font-family="Avenir Next, Segoe UI, sans-serif">~/.sub2api-cleaner/...</text>
+
+  <rect x="562" y="532" width="722" height="60" rx="18" fill="#E7F5F2" stroke="#0B7A75" stroke-opacity="0.18"/>
+  <text x="590" y="571" fill="#065F5B" font-size="18" font-family="Avenir Next, Segoe UI, sans-serif" font-weight="600">Scan complete. Review candidates, then delete with backup-first safety.</text>
+
+  <rect x="562" y="614" width="722" height="146" rx="22" fill="#FFFDF9" stroke="#8A6A4F" stroke-opacity="0.16"/>
+  <rect x="562" y="614" width="722" height="42" rx="22" fill="#F6EEE0"/>
+  <text x="588" y="641" fill="#6B5B4D" font-size="13" font-family="Avenir Next, Segoe UI, sans-serif" letter-spacing="1.5">ID</text>
+  <text x="662" y="641" fill="#6B5B4D" font-size="13" font-family="Avenir Next, Segoe UI, sans-serif" letter-spacing="1.5">NAME</text>
+  <text x="974" y="641" fill="#6B5B4D" font-size="13" font-family="Avenir Next, Segoe UI, sans-serif" letter-spacing="1.5">STATUS</text>
+  <text x="1068" y="641" fill="#6B5B4D" font-size="13" font-family="Avenir Next, Segoe UI, sans-serif" letter-spacing="1.5">7D%</text>
+  <text x="1144" y="641" fill="#6B5B4D" font-size="13" font-family="Avenir Next, Segoe UI, sans-serif" letter-spacing="1.5">RESULT</text>
+
+  <text x="588" y="689" fill="#241B14" font-size="18" font-family="SFMono-Regular, Menlo, monospace">1368</text>
+  <text x="662" y="689" fill="#241B14" font-size="18" font-family="Avenir Next, Segoe UI, sans-serif">mosera3e63e9@yo.hush2u.com</text>
+  <text x="976" y="689" fill="#241B14" font-size="18" font-family="Avenir Next, Segoe UI, sans-serif">active</text>
+  <text x="1072" y="689" fill="#A13D2D" font-size="18" font-family="Georgia, Times New Roman, serif" font-weight="700">100</text>
+  <rect x="1140" y="668" width="112" height="32" rx="16" fill="#A13D2D" fill-opacity="0.12"/>
+  <text x="1158" y="689" fill="#A13D2D" font-size="15" font-family="Avenir Next, Segoe UI, sans-serif" font-weight="600">delete_candidate</text>
+
+  <text x="588" y="735" fill="#241B14" font-size="18" font-family="SFMono-Regular, Menlo, monospace">1364</text>
+  <text x="662" y="735" fill="#241B14" font-size="18" font-family="Avenir Next, Segoe UI, sans-serif">ammamaria3e63b0@g9.cloudvxz.com</text>
+  <text x="976" y="735" fill="#241B14" font-size="18" font-family="Avenir Next, Segoe UI, sans-serif">active</text>
+  <text x="1072" y="735" fill="#A13D2D" font-size="18" font-family="Georgia, Times New Roman, serif" font-weight="700">100</text>
+  <rect x="1140" y="714" width="112" height="32" rx="16" fill="#A13D2D" fill-opacity="0.12"/>
+  <text x="1158" y="735" fill="#A13D2D" font-size="15" font-family="Avenir Next, Segoe UI, sans-serif" font-weight="600">delete_candidate</text>
+</svg>
